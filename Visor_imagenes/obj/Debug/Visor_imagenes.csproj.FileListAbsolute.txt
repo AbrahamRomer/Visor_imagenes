@@ -1,0 +1,11 @@
+C:\Users\HP\Desktop\Visual 1 2025\Visor_imagenes\Visor_imagenes\bin\Debug\Visor_imagenes.exe.config
+C:\Users\HP\Desktop\Visual 1 2025\Visor_imagenes\Visor_imagenes\bin\Debug\Visor_imagenes.exe
+C:\Users\HP\Desktop\Visual 1 2025\Visor_imagenes\Visor_imagenes\bin\Debug\Visor_imagenes.pdb
+C:\Users\HP\Desktop\Visual 1 2025\Visor_imagenes\Visor_imagenes\obj\Debug\Visor_imagenes.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Visual 1 2025\Visor_imagenes\Visor_imagenes\obj\Debug\Visor_imagenes.Properties.Resources.resources
+C:\Users\HP\Desktop\Visual 1 2025\Visor_imagenes\Visor_imagenes\obj\Debug\Visor_imagenes.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\Visual 1 2025\Visor_imagenes\Visor_imagenes\obj\Debug\Visor_imagenes.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Visual 1 2025\Visor_imagenes\Visor_imagenes\obj\Debug\Visor_imagenes.exe
+C:\Users\HP\Desktop\Visual 1 2025\Visor_imagenes\Visor_imagenes\obj\Debug\Visor_imagenes.pdb
+C:\Users\HP\Desktop\Visual 1 2025\Visor_imagenes\Visor_imagenes\obj\Debug\Visor_imagenes.exe.config
+C:\Users\HP\Desktop\Visual 1 2025\Visor_imagenes\Visor_imagenes\obj\Debug\VisorImagenes.Form1.resources
